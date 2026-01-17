@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2022,
+    "price": 28500,
+    "mileage": 15000,
+    "location": "Lagos",
+    "description": "Well maintained Toyota Camry with full service history. Single owner, no accidents. Features include leather seats, sunroof, and advanced safety features.",
+    "images": [
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=600&q=80",
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=600&q=80",
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=600&q=80"
+    ],
+    "seller": { "name": "John Adeyemi", "phone": "+2348012345678" },
+    "featured": true
+  },
+  {
+    "id": 2,
+    "brand": "Honda",
+    "model": "Accord",
+    "year": 2021,
+    "price": 26000,
+    "mileage": 22000,
+    "location": "Abuja",
+    "description": "Reliable Honda Accord in excellent condition. Low mileage, clean interior. Perfect for daily commuting with great fuel efficiency.",
+    "images": [
+      "https://images.unsplash.com/photo-1606611013016-969c19ba27bb?w=600&q=80",
+      "https://images.unsplash.com/photo-1606611013016-969c19ba27bb?w=600&q=80",
+      "https://images.unsplash.com/photo-1606611013016-969c19ba27bb?w=600&q=80"
+    ],
+    "seller": { "name": "Sarah Okonkwo", "phone": "+2348023456789" },
+    "featured": true
+  },
+  {
+    "id": 3,
+    "brand": "Lexus",
+    "model": "RX 350",
+    "year": 2020,
+    "price": 45000,
+    "mileage": 30000,
+    "location": "Port Harcourt",
+    "description": "Luxury SUV with premium features. Navigation system, premium sound, heated seats. Well serviced at authorized dealer.",
+    "images": [
+      "https://images.unsplash.com/photo-1619682817481-e994891cd1f5?w=600&q=80",
+      "https://images.unsplash.com/photo-1619682817481-e994891cd1f5?w=600&q=80",
+      "https://images.unsplash.com/photo-1619682817481-e994891cd1f5?w=600&q=80"
+    ],
+    "seller": { "name": "Michael Eze", "phone": "+2348034567890" },
+    "featured": true
+  },
+  {
+    "id": 4,
+    "brand": "Mercedes-Benz",
+    "model": "C300",
+    "year": 2021,
+    "price": 52000,
+    "mileage": 18000,
+    "location": "Lagos",
+    "description": "Stunning Mercedes C300 with AMG package. Pristine condition, garage kept. All features working perfectly.",
+    "images": [
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80",
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80",
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80"
+    ],
+    "seller": { "name": "Chidinma Nwachukwu", "phone": "+2348045678901" },
+    "featured": true
+  },
+  {
+    "id": 5,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "price": 24000,
+    "mileage": 8000,
+    "location": "Ibadan",
+    "description": "Almost new Toyota Corolla. Factory warranty still valid. Excellent fuel economy and reliability.",
+    "images": [
+      "https://images.unsplash.com/photo-1623869675781-80aa31012a5a?w=600&q=80",
+      "https://images.unsplash.com/photo-1623869675781-80aa31012a5a?w=600&q=80",
+      "https://images.unsplash.com/photo-1623869675781-80aa31012a5a?w=600&q=80"
+    ],
+    "seller": { "name": "Oluwaseun Bakare", "phone": "+2348056789012" },
+    "featured": false
+  },
+  {
+    "id": 6,
+    "brand": "Honda",
+    "model": "CR-V",
+    "year": 2022,
+    "price": 35000,
+    "mileage": 20000,
+    "location": "Kano",
+    "description": "Spacious family SUV with excellent cargo space. AWD system, Honda Sensing safety suite included.",
+    "images": [
+      "https://images.unsplash.com/photo-1568844293986-8c1a5f8b9c89?w=600&q=80",
+      "https://images.unsplash.com/photo-1568844293986-8c1a5f8b9c89?w=600&q=80",
+      "https://images.unsplash.com/photo-1568844293986-8c1a5f8b9c89?w=600&q=80"
+    ],
+    "seller": { "name": "Aminu Garba", "phone": "+2348067890123" },
+    "featured": false
+  },
+  {
+    "id": 7,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2020,
+    "price": 58000,
+    "mileage": 35000,
+    "location": "Lagos",
+    "description": "Powerful BMW X5 with M Sport package. Twin turbo engine, panoramic sunroof, premium sound system.",
+    "images": [
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80",
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80",
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80"
+    ],
+    "seller": { "name": "Emeka Obi", "phone": "+2348078901234" },
+    "featured": false
+  },
+  {
+    "id": 8,
+    "brand": "Lexus",
+    "model": "ES 350",
+    "year": 2021,
+    "price": 42000,
+    "mileage": 25000,
+    "location": "Abuja",
+    "description": "Smooth and quiet luxury sedan. Mark Levinson audio, ventilated seats, adaptive cruise control.",
+    "images": [
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&q=80",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&q=80",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&q=80"
+    ],
+    "seller": { "name": "Grace Adekunle", "phone": "+2348089012345" },
+    "featured": false
+  },
+  {
+    "id": 9,
+    "brand": "Toyota",
+    "model": "Highlander",
+    "year": 2022,
+    "price": 48000,
+    "mileage": 12000,
+    "location": "Enugu",
+    "description": "7-seater family SUV with third row seating. Toyota Safety Sense, Apple CarPlay, Android Auto.",
+    "images": [
+      "https://images.unsplash.com/photo-1559416523-140ddc3d238c?w=600&q=80",
+      "https://images.unsplash.com/photo-1559416523-140ddc3d238c?w=600&q=80",
+      "https://images.unsplash.com/photo-1559416523-140ddc3d238c?w=600&q=80"
+    ],
+    "seller": { "name": "Chukwuma Igwe", "phone": "+2348090123456" },
+    "featured": false
+  },
+  {
+    "id": 10,
+    "brand": "Honda",
+    "model": "Pilot",
+    "year": 2021,
+    "price": 44000,
+    "mileage": 28000,
+    "location": "Lagos",
+    "description": "Full-size SUV perfect for large families. Powerful V6 engine, spacious interior, excellent safety ratings.",
+    "images": [
+      "https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=600&q=80",
+      "https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=600&q=80",
+      "https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=600&q=80"
+    ],
+    "seller": { "name": "Folake Williams", "phone": "+2348001234567" },
+    "featured": false
+  },
+  {
+    "id": 11,
+    "brand": "Mercedes-Benz",
+    "model": "GLE 450",
+    "year": 2022,
+    "price": 72000,
+    "mileage": 15000,
+    "location": "Abuja",
+    "description": "Premium luxury SUV with MBUX system. Burmester sound, air suspension, 360-degree camera.",
+    "images": [
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=80",
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=80",
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=80"
+    ],
+    "seller": { "name": "Bola Adesanya", "phone": "+2348011234567" },
+    "featured": false
+  },
+  {
+    "id": 12,
+    "brand": "Toyota",
+    "model": "RAV4",
+    "year": 2023,
+    "price": 32000,
+    "mileage": 5000,
+    "location": "Port Harcourt",
+    "description": "Nearly new RAV4 with hybrid technology. Excellent fuel economy, all-wheel drive, modern styling.",
+    "images": [
+      "https://images.unsplash.com/photo-1581540222194-0def2dda95b8?w=600&q=80",
+      "https://images.unsplash.com/photo-1581540222194-0def2dda95b8?w=600&q=80",
+      "https://images.unsplash.com/photo-1581540222194-0def2dda95b8?w=600&q=80"
+    ],
+    "seller": { "name": "Ikenna Okoro", "phone": "+2348021234567" },
+    "featured": false
+  },
+  {
+    "id": 13,
+    "brand": "BMW",
+    "model": "3 Series",
+    "year": 2021,
+    "price": 46000,
+    "mileage": 22000,
+    "location": "Lagos",
+    "description": "Sporty sedan with excellent handling. M Sport package, digital cockpit, wireless charging.",
+    "images": [
+      "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?w=600&q=80",
+      "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?w=600&q=80",
+      "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?w=600&q=80"
+    ],
+    "seller": { "name": "Tunde Fashola", "phone": "+2348031234567" },
+    "featured": false
+  },
+  {
+    "id": 14,
+    "brand": "Lexus",
+    "model": "GX 460",
+    "year": 2020,
+    "price": 55000,
+    "mileage": 40000,
+    "location": "Kano",
+    "description": "Rugged luxury SUV built for any terrain. V8 engine, Kinetic Dynamic Suspension, premium leather.",
+    "images": [
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?w=600&q=80",
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?w=600&q=80",
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?w=600&q=80"
+    ],
+    "seller": { "name": "Musa Yusuf", "phone": "+2348041234567" },
+    "featured": false
+  },
+  {
+    "id": 15,
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2022,
+    "price": 22000,
+    "mileage": 18000,
+    "location": "Ibadan",
+    "description": "Popular compact sedan with sporty design. Turbocharged engine, Honda Sensing, excellent value.",
+    "images": [
+      "https://images.unsplash.com/photo-1590510696023-18c00e2ece6f?w=600&q=80",
+      "https://images.unsplash.com/photo-1590510696023-18c00e2ece6f?w=600&q=80",
+      "https://images.unsplash.com/photo-1590510696023-18c00e2ece6f?w=600&q=80"
+    ],
+    "seller": { "name": "Adebayo Oladipo", "phone": "+2348051234567" },
+    "featured": false
+  },
+  {
+    "id": 16,
+    "brand": "Toyota",
+    "model": "Land Cruiser",
+    "year": 2021,
+    "price": 85000,
+    "mileage": 20000,
+    "location": "Abuja",
+    "description": "Flagship SUV with legendary reliability. V8 power, off-road capability, luxury comfort combined.",
+    "images": [
+      "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=600&q=80",
+      "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=600&q=80",
+      "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=600&q=80"
+    ],
+    "seller": { "name": "Ahmed Ibrahim", "phone": "+2348061234567" },
+    "featured": false
+  },
+  {
+    "id": 17,
+    "brand": "Mercedes-Benz",
+    "model": "E350",
+    "year": 2020,
+    "price": 48000,
+    "mileage": 32000,
+    "location": "Lagos",
+    "description": "Executive sedan with sophisticated styling. Ambient lighting, premium audio, semi-autonomous driving.",
+    "images": [
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=80",
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=80",
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&q=80"
+    ],
+    "seller": { "name": "Ngozi Onyeka", "phone": "+2348071234567" },
+    "featured": false
+  },
+  {
+    "id": 18,
+    "brand": "BMW",
+    "model": "X3",
+    "year": 2022,
+    "price": 52000,
+    "mileage": 14000,
+    "location": "Port Harcourt",
+    "description": "Compact luxury SUV with agile handling. xDrive AWD, iDrive 7, heads-up display.",
+    "images": [
+      "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=600&q=80",
+      "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=600&q=80",
+      "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=600&q=80"
+    ],
+    "seller": { "name": "Funmi Adeleke", "phone": "+2348081234567" },
+    "featured": false
+  },
+  {
+    "id": 19,
+    "brand": "Lexus",
+    "model": "NX 300",
+    "year": 2022,
+    "price": 40000,
+    "mileage": 16000,
+    "location": "Enugu",
+    "description": "Compact luxury crossover with striking design. Turbocharged engine, Lexus Safety System+.",
+    "images": [
+      "https://images.unsplash.com/photo-1616422285623-13ff0162193c?w=600&q=80",
+      "https://images.unsplash.com/photo-1616422285623-13ff0162193c?w=600&q=80",
+      "https://images.unsplash.com/photo-1616422285623-13ff0162193c?w=600&q=80"
+    ],
+    "seller": { "name": "Obiora Nnamdi", "phone": "+2348091234567" },
+    "featured": false
+  },
+  {
+    "id": 20,
+    "brand": "Honda",
+    "model": "HR-V",
+    "year": 2023,
+    "price": 28000,
+    "mileage": 7000,
+    "location": "Lagos",
+    "description": "Versatile subcompact SUV with magic seats. Excellent visibility, fuel efficient, modern features.",
+    "images": [
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&q=80",
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&q=80",
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&q=80"
+    ],
+    "seller": { "name": "Yemi Ajayi", "phone": "+2348002345678" },
+    "featured": false
+  }
+]
